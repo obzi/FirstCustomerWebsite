@@ -87,7 +87,7 @@ export const Header = () => {
             isMobileMenuOpen ? "max-h-[500px] opacity-100" : "max-h-0 opacity-0"
           }`}
         >
-          <div className="py-4 space-y-1 border-t border-[#C8A97E]/20">
+          <div className="py-4 space-y-1 border-t border-[#C8A97E]/20 bg-[#0A0A0A]/95 backdrop-blur-xl -mx-4 px-4 sm:-mx-6 sm:px-6">
             {navLinks.map((link) => (
               <button
                 key={link.href}
