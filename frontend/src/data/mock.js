@@ -122,7 +122,7 @@ export const aboutContent = {
 };
 
 export const stats = [
-  { value: "5\u2605", label: "Hodnocení" },
+  { value: "5★", label: "Hodnocení" },
   { value: "1000+", label: "Spokojených klientů" },
   { value: "6+", label: "Let zkušeností" },
 ];
