@@ -116,8 +116,8 @@ export const images = {
 
 export const aboutContent = {
   title: "O nás",
-  description: "Marino Barber Shop je prémiový pánský barber shop v Brně‑Králově Poli, kde se klade důraz na precizní střihy, profesionální úpravu vousů a osobní přístup ke každému klientovi.",
-  extended: "Zkušený tým barberů nabízí profesionální péči o vaše vlasy a vousy – ať už chcete klasický střih, moderní fade, kompletní grooming nebo „full service" péči. Naši barbeři naslouchají vašim přáním a vždy doporučí nejlepší řešení podle typu vlasů i stylu, který si přejete.",
+  description: "Marino Barber Shop je prémiový pánský barber shop v Brně-Králově Poli, kde se klade důraz na precizní střihy, profesionální úpravu vousů a osobní přístup ke každému klientovi.",
+  extended: "Zkušený tým barberů nabízí profesionální péči o vaše vlasy a vousy – ať už chcete klasický střih, moderní fade, kompletní grooming nebo \"full service" péči. Naši barbeři naslouchají vašim přáním a vždy doporučí nejlepší řešení podle typu vlasů i stylu, který si přejete.",
   whyUs: "V Marino Barber Shop se zaměřujeme na detail, styl a individuální přístup. Každý střih je šitý na míru vašim představám – bez kompromisů.",
 };
 
