@@ -46,7 +46,17 @@ module.exports = {
   			border: 'hsl(var(--border))',
   			input: 'hsl(var(--input))',
   			ring: 'hsl(var(--ring))',
-  			chart: {
+  			barber: {
+				black: '#0A0A0A',
+				charcoal: '#141414',
+				dark: '#1A1A1A',
+				gold: '#C8A97E',
+				'gold-light': '#D4B896',
+				cream: '#F5F0E8',
+				'gray-warm': '#A0998E',
+				border: '#2A2520',
+			},
+			chart: {
   				'1': 'hsl(var(--chart-1))',
   				'2': 'hsl(var(--chart-2))',
   				'3': 'hsl(var(--chart-3))',
@@ -74,7 +84,9 @@ module.exports = {
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+			'fade-in': 'fade-in 0.8s ease-out forwards',
+			'fade-in-up': 'fade-in-up 0.8s ease-out forwards'
   		}
   	}
   },
