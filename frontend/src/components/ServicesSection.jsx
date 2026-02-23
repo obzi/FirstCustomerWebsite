@@ -2,7 +2,7 @@ import { Scissors, ArrowRight, Crown, Zap } from "lucide-react";
 import { Button } from "./ui/button";
 import { Card, CardContent } from "./ui/card";
 import { Badge } from "./ui/badge";
-import { services, siteConfig } from "../data/mock";
+import { useData } from "../context/DataContext";
 import { useInView } from "../hooks/useInView";
 
 const categoryIcons = {
@@ -14,6 +14,9 @@ const categoryIcons = {
 };
 
 export const ServicesSection = () => {
+  const { data } = useData();
+  const services = data.services;
+  const siteConfig = data.siteConfig;
   const [ref, isInView] = useInView();
 
   return (
