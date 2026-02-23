@@ -1,0 +1,21 @@
+Options -MultiViews
+RewriteEngine On
+
+# Ochrana config.php a cache souborů před přímým přístupem
+<FilesMatch "^(config\.php|reviews_cache\.json)$">
+    Order deny,allow
+    Deny from all
+</FilesMatch>
+
+# PHP soubory v /api/ zpracovat normálně
+RewriteCond %{REQUEST_URI} ^/api/ [NC]
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Existující soubory a adresáře vrátit normálně
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Vše ostatní přesměrovat na index.html (React Router)
+RewriteRule ^ /index.html [L]
