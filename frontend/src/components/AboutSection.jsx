@@ -1,10 +1,14 @@
 import { Award, Users, Clock } from "lucide-react";
-import { aboutContent, stats, images } from "../data/mock";
+import { useData } from "../context/DataContext";
 import { useInView } from "../hooks/useInView";
 
 const statIcons = [Award, Users, Clock];
 
 export const AboutSection = () => {
+  const { data } = useData();
+  const aboutContent = data.aboutContent;
+  const stats = data.stats;
+  const images = data.images;
   const [ref, isInView] = useInView();
 
   return (
