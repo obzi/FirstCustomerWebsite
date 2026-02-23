@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X, Phone, Scissors } from "lucide-react";
 import { Button } from "./ui/button";
-import { siteConfig } from "../data/mock";
+import { useData } from "../context/DataContext";
 
 const navLinks = [
   { label: "O nás", href: "#about" },
@@ -11,6 +11,8 @@ const navLinks = [
 ];
 
 export const Header = () => {
+  const { data } = useData();
+  const siteConfig = data.siteConfig;
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
