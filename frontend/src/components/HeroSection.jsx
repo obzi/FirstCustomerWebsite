@@ -1,8 +1,11 @@
 import { ChevronDown, Calendar, ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
-import { siteConfig, images } from "../data/mock";
+import { useData } from "../context/DataContext";
 
 export const HeroSection = () => {
+  const { data } = useData();
+  const siteConfig = data.siteConfig;
+  const images = data.images;
   const scrollToServices = () => {
     const el = document.querySelector("#services");
     if (el) el.scrollIntoView({ behavior: "smooth" });
