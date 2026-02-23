@@ -1,0 +1,10 @@
+# Zakázat přímý přístup ke config souboru
+<Files "config.php">
+    Order deny,allow
+    Deny from all
+</Files>
+
+<Files "reviews_cache.json">
+    Order deny,allow
+    Deny from all
+</Files>
