@@ -1,9 +1,12 @@
 import { MapPin, Phone, Clock, Calendar, ArrowRight, ExternalLink } from "lucide-react";
 import { Button } from "./ui/button";
-import { siteConfig, openingHours } from "../data/mock";
+import { useData } from "../context/DataContext";
 import { useInView } from "../hooks/useInView";
 
 export const ContactSection = () => {
+  const { data } = useData();
+  const siteConfig = data.siteConfig;
+  const openingHours = data.openingHours;
   const [ref, isInView] = useInView();
   const today = new Date().getDay();
   const todayIndex = today === 0 ? 6 : today - 1;
