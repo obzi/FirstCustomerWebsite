@@ -9,6 +9,8 @@ const navLinks = [
 ];
 
 export const Footer = () => {
+  const { data } = useData();
+  const siteConfig = data.siteConfig;
   const currentYear = new Date().getFullYear();
 
   const scrollToSection = (href) => {
