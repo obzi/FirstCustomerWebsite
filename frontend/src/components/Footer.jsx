@@ -1,5 +1,5 @@
 import { Scissors, Phone, MapPin, ArrowUpRight } from "lucide-react";
-import { siteConfig } from "../data/mock";
+import { useData } from "../context/DataContext";
 
 const navLinks = [
   { label: "O nás", href: "#about" },
